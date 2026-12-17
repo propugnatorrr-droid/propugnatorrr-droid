@@ -11,7 +11,7 @@ I build AI agents, CRM and ERP systems, and the products around them. Source is 
 ## LAUNCH STATUS BOARD
 
 <p align="center">
-  <img src="assets/status.svg?v=ed6a1b8d" alt="Launch status board. Each live product shows GO or NO-GO, response time in milliseconds and the last-checked time in UTC." width="100%">
+  <img src="assets/status.svg?v=152510f4" alt="Launch status board. Each live product shows GO or NO-GO, response time in milliseconds and the last-checked time in UTC." width="100%">
 </p>
 
 A GitHub Action requests every product URL every 6 hours. If a site is down, the board says NO-GO.
